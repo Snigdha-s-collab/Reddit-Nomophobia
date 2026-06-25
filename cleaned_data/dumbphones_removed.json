@@ -1,0 +1,74 @@
+[
+  {
+    "post_id": "1kotz93",
+    "subreddit": "dumbphones",
+    "author": "SuggestionHuge1639",
+    "score": 22,
+    "upvote_ratio": 0.9599999785423279,
+    "num_comments_original": 4,
+    "created_utc": 1747491233,
+    "created_date": "2025-05-17 19:43:53",
+    "url": "https://i.redd.it/b659xhtioc1f1.jpeg",
+    "title_original": "EDC reuploaded-",
+    "text_original": "",
+    "title_cleaned": "EDC reuploaded-",
+    "text_cleaned": "",
+    "combined_text": "EDC reuploaded-",
+    "comments": [],
+    "num_comments_cleaned": 0,
+    "comments_removed": 0,
+    "removed": true,
+    "remove_reasons": [
+      "too_short"
+    ],
+    "text_length": 15
+  },
+  {
+    "post_id": "1kievkp",
+    "subreddit": "dumbphones",
+    "author": "KaasRasp",
+    "score": 14,
+    "upvote_ratio": 0.94,
+    "num_comments_original": 5,
+    "created_utc": 1746785303.0,
+    "created_date": "2025-05-09 15:38:23",
+    "url": "https://i.redd.it/yu6hf3w9dqze1.jpeg",
+    "title_original": "My Semi-dumb iPhone",
+    "text_original": "",
+    "title_cleaned": "My Semi-dumb iPhone",
+    "text_cleaned": "",
+    "combined_text": "My Semi-dumb iPhone",
+    "comments": [],
+    "num_comments_cleaned": 0,
+    "comments_removed": 0,
+    "removed": true,
+    "remove_reasons": [
+      "too_short"
+    ],
+    "text_length": 19
+  },
+  {
+    "post_id": "1kh8ls5",
+    "subreddit": "dumbphones",
+    "author": "mimo05best",
+    "score": 1,
+    "upvote_ratio": 1.0,
+    "num_comments_original": 1,
+    "created_utc": 1746651955.0,
+    "created_date": "2025-05-08 02:35:55",
+    "url": "https://i.redd.it/msx8aawxcfze1.jpeg",
+    "title_original": "my first phone ever 🥰",
+    "text_original": "",
+    "title_cleaned": "my first phone ever",
+    "text_cleaned": "",
+    "combined_text": "my first phone ever",
+    "comments": [],
+    "num_comments_cleaned": 0,
+    "comments_removed": 0,
+    "removed": true,
+    "remove_reasons": [
+      "too_short"
+    ],
+    "text_length": 19
+  }
+]

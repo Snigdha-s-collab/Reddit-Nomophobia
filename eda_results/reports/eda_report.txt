@@ -1,0 +1,324 @@
+======================================================================
+EXPLORATORY DATA ANALYSIS REPORT
+NOMOPHOBIA RESEARCH - REDDIT DATA
+======================================================================
+
+Generated: 2026-06-16 10:31:38
+
+======================================================================
+OVERALL DATASET SUMMARY
+======================================================================
+Total subreddits: 7
+Total posts: 3163
+Total comments: 26281
+Total text pieces: 29444
+
+======================================================================
+SUBREDDIT BREAKDOWN
+======================================================================
+
+r/nosurf:
+  Posts: 798
+  Comments: 5661
+  Avg comments/post: 7.1
+  Avg post length: 1025 characters
+  Avg comment length: 286 characters
+  Avg score: 7.8
+
+r/digitalminimalism:
+  Posts: 595
+  Comments: 8578
+  Avg comments/post: 14.4
+  Avg post length: 984 characters
+  Avg comment length: 258 characters
+  Avg score: 55.2
+
+r/dumbphones:
+  Posts: 597
+  Comments: 0
+  Avg comments/post: 0.0
+  Avg post length: 653 characters
+  Avg comment length: 0 characters
+  Avg score: 21.4
+
+r/StopGaming:
+  Posts: 394
+  Comments: 3841
+  Avg comments/post: 9.7
+  Avg post length: 1073 characters
+  Avg comment length: 363 characters
+  Avg score: 8.9
+
+r/productivity:
+  Posts: 257
+  Comments: 2278
+  Avg comments/post: 8.9
+  Avg post length: 902 characters
+  Avg comment length: 252 characters
+  Avg score: 32.1
+
+r/getdisciplined:
+  Posts: 228
+  Comments: 2102
+  Avg comments/post: 9.2
+  Avg post length: 1375 characters
+  Avg comment length: 306 characters
+  Avg score: 90.6
+
+r/selfimprovement:
+  Posts: 294
+  Comments: 3821
+  Avg comments/post: 13.0
+  Avg post length: 1667 characters
+  Avg comment length: 326 characters
+  Avg score: 69.4
+
+======================================================================
+TOP WORDS PER SUBREDDIT
+======================================================================
+
+r/nosurf - Top 20 Words:
+   1. time                 ( 1891)
+   2. phone                ( 1532)
+   3. social               ( 1364)
+   4. media                ( 1233)
+   5. life                 ( 1031)
+   6. internet             (  890)
+   7. good                 (  770)
+   8. day                  (  723)
+   9. find                 (  665)
+  10. youtube              (  641)
+  11. see                  (  632)
+  12. back                 (  627)
+  13. read                 (  600)
+  14. work                 (  596)
+  15. app                  (  589)
+  16. actually             (  531)
+  17. without              (  518)
+  18. try                  (  517)
+  19. real                 (  515)
+  20. online               (  487)
+
+r/digitalminimalism - Top 20 Words:
+   1. phone                ( 3053)
+   2. time                 ( 2577)
+   3. social               ( 1682)
+   4. media                ( 1589)
+   5. app                  ( 1478)
+   6. apps                 ( 1082)
+   7. day                  (  943)
+   8. life                 (  920)
+   9. digital              (  917)
+  10. good                 (  886)
+  11. screen               (  878)
+  12. work                 (  875)
+  13. back                 (  803)
+  14. instagram            (  735)
+  15. see                  (  693)
+  16. find                 (  686)
+  17. keep                 (  618)
+  18. read                 (  604)
+  19. years                (  602)
+  20. without              (  596)
+
+r/dumbphones - Top 20 Words:
+   1. phone                ( 1034)
+   2. flip                 (  269)
+   3. work                 (  251)
+   4. dumb                 (  213)
+   5. phones               (  211)
+   6. apps                 (  209)
+   7. looking              (  193)
+   8. dumbphone            (  187)
+   9. time                 (  180)
+  10. nokia                (  160)
+  11. iphone               (  145)
+  12. app                  (  144)
+  13. whatsapp             (  142)
+  14. screen               (  139)
+  15. find                 (  137)
+  16. help                 (  130)
+  17. smartphone           (  127)
+  18. google               (  113)
+  19. good                 (  110)
+  20. back                 (  109)
+
+r/StopGaming - Top 20 Words:
+   1. gaming               ( 2495)
+   2. games                ( 2028)
+   3. time                 ( 1955)
+   4. game                 ( 1579)
+   5. life                 ( 1479)
+   6. play                 ( 1021)
+   7. playing              (  851)
+   8. good                 (  810)
+   9. day                  (  745)
+  10. addiction            (  682)
+  11. hours                (  671)
+  12. video                (  670)
+  13. quit                 (  620)
+  14. back                 (  609)
+  15. work                 (  579)
+  16. better               (  505)
+  17. real                 (  484)
+  18. years                (  465)
+  19. try                  (  460)
+  20. stop                 (  455)
+
+r/productivity - Top 20 Words:
+   1. time                 (  798)
+   2. work                 (  526)
+   3. day                  (  522)
+   4. phone                (  416)
+   5. app                  (  415)
+   6. good                 (  274)
+   7. try                  (  263)
+   8. life                 (  258)
+   9. apps                 (  248)
+  10. help                 (  236)
+  11. actually             (  235)
+  12. brain                (  230)
+  13. every                (  217)
+  14. tasks                (  214)
+  15. focus                (  213)
+  16. keep                 (  208)
+  17. start                (  207)
+  18. take                 (  206)
+  19. productivity         (  204)
+  20. hours                (  203)
+
+r/getdisciplined - Top 20 Words:
+   1. time                 (  737)
+   2. life                 (  605)
+   3. day                  (  526)
+   4. work                 (  428)
+   5. good                 (  349)
+   6. start                (  329)
+   7. help                 (  313)
+   8. phone                (  310)
+   9. try                  (  293)
+  10. back                 (  271)
+  11. take                 (  265)
+  12. first                (  243)
+  13. keep                 (  238)
+  14. every                (  234)
+  15. actually             (  226)
+  16. better               (  224)
+  17. read                 (  218)
+  18. find                 (  215)
+  19. started              (  201)
+  20. trying               (  199)
+
+r/selfimprovement - Top 20 Words:
+   1. time                 ( 1181)
+   2. life                 ( 1127)
+   3. good                 (  711)
+   4. work                 (  614)
+   5. day                  (  575)
+   6. start                (  508)
+   7. better               (  491)
+   8. try                  (  489)
+   9. say                  (  447)
+  10. love                 (  446)
+  11. help                 (  439)
+  12. see                  (  434)
+  13. find                 (  433)
+  14. self                 (  415)
+  15. never                (  407)
+  16. keep                 (  384)
+  17. right                (  383)
+  18. take                 (  378)
+  19. every                (  370)
+  20. anything             (  364)
+
+======================================================================
+TOP PHRASES (BIGRAMS) PER SUBREDDIT
+======================================================================
+
+r/nosurf - Top 10 Phrases:
+   1. social media                   ( 1104)
+   2. screen time                    (  220)
+   3. real life                      (  119)
+   4. years ago                      (   87)
+   5. spend time                     (   81)
+   6. cold turkey                    (   80)
+   7. mental health                  (   75)
+   8. every day                      (   63)
+   9. video games                    (   59)
+  10. attention span                 (   59)
+
+r/digitalminimalism - Top 10 Phrases:
+   1. social media                   ( 1455)
+   2. screen time                    (  469)
+   3. digital minimalism             (  375)
+   4. years ago                      (  172)
+   5. dumb phone                     (  130)
+   6. flip phone                     (  109)
+   7. spend time                     (   95)
+   8. good luck                      (   91)
+   9. every day                      (   82)
+  10. alarm clock                    (   80)
+
+r/dumbphones - Top 10 Phrases:
+   1. dumb phone                     (  153)
+   2. flip phone                     (  142)
+   3. social media                   (   59)
+   4. flip phones                    (   44)
+   5. samsung galaxy                 (   40)
+   6. google maps                    (   34)
+   7. screen time                    (   34)
+   8. sim card                       (   33)
+   9. dumb phones                    (   27)
+  10. mive style                     (   26)
+
+r/StopGaming - Top 10 Phrases:
+   1. video games                    (  486)
+   2. real life                      (  202)
+   3. gaming addiction               (  143)
+   4. video game                     (  134)
+   5. hours day                      (  131)
+   6. good luck                      (  115)
+   7. quit gaming                    (  110)
+   8. play games                     (  110)
+   9. playing games                  (  104)
+  10. spend time                     (   97)
+
+r/productivity - Top 10 Phrases:
+   1. social media                   (  130)
+   2. screen time                    (   65)
+   3. every day                      (   54)
+   4. pen paper                      (   30)
+   5. todo list                      (   27)
+   6. spend time                     (   25)
+   7. hours day                      (   25)
+   8. years ago                      (   24)
+   9. next day                       (   23)
+  10. google calendar                (   23)
+
+r/getdisciplined - Top 10 Phrases:
+   1. social media                   (  139)
+   2. every day                      (   68)
+   3. screen time                    (   35)
+   4. good luck                      (   33)
+   5. every time                     (   32)
+   6. mental health                  (   29)
+   7. start small                    (   25)
+   8. years ago                      (   23)
+   9. every single                   (   23)
+  10. day day                        (   22)
+
+r/selfimprovement - Top 10 Phrases:
+   1. social media                   (  152)
+   2. every day                      (  104)
+   3. self improvement               (   69)
+   4. mental health                  (   63)
+   5. every time                     (   53)
+   6. good luck                      (   47)
+   7. spend time                     (   44)
+   8. years ago                      (   43)
+   9. long time                      (   39)
+  10. self love                      (   38)
+
+======================================================================
+END OF REPORT
+======================================================================

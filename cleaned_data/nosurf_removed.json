@@ -1,0 +1,67 @@
+[
+  {
+    "post_id": "1kily9q",
+    "subreddit": "nosurf",
+    "author": "Unfair-Economist-260",
+    "score": 0,
+    "upvote_ratio": 0.5,
+    "num_comments_original": 1,
+    "created_utc": 1746806138,
+    "created_date": "2025-05-09 21:25:38",
+    "url": "https://www.reddit.com/r/nosurf/comments/1kily9q/me/",
+    "title_original": "Me",
+    "text_original": "",
+    "title_cleaned": "Me",
+    "text_cleaned": "",
+    "combined_text": "Me",
+    "comments": [],
+    "num_comments_cleaned": 0,
+    "comments_removed": 1,
+    "removed": true,
+    "remove_reasons": [
+      "too_short"
+    ],
+    "text_length": 2
+  },
+  {
+    "post_id": "1k64zyd",
+    "subreddit": "nosurf",
+    "author": "Chrischris40",
+    "score": 1,
+    "upvote_ratio": 0.54,
+    "num_comments_original": 2,
+    "created_utc": 1745429264.0,
+    "created_date": "2025-04-23 22:57:44",
+    "url": "https://www.reddit.com/r/nosurf/comments/1k64zyd/i_just_want_to_die/",
+    "title_original": "I just want to die",
+    "text_original": "",
+    "title_cleaned": "I just want to die",
+    "text_cleaned": "",
+    "combined_text": "I just want to die",
+    "comments": [
+      {
+        "comment_id": "moo4l1b",
+        "author": "Subject_Specific1091",
+        "text_original": "happiest r/nosurf post\n\n\nbut living in the internet you can't help to feel like that naturally, trust me",
+        "text_cleaned": "happiest r/nosurf post but living in the internet you can't help to feel like that naturally, trust me",
+        "score": 8,
+        "created_utc": 1745439604.0
+      },
+      {
+        "comment_id": "monrsrg",
+        "author": "livinnick",
+        "text_original": "When I was your age, I was a dishwasher, who wasn’t in school anymore with part of my paychecks going to court fines, along with major substance abuse issues. I made mistakes that were/are hard to live with. Things seem like you can’t recover from or get out of what ever it is that is happening. But you can and you will if you give yourself a chance! Even if it seems pointless, keep chugging along and some good things will happen!",
+        "text_cleaned": "When I was your age, I was a dishwasher, who wasn t in school anymore with part of my paychecks going to court fines, along with major substance abuse issues. I made mistakes that were/are hard to live with. Things seem like you can t recover from or get out of what ever it is that is happening. But you can and you will if you give yourself a chance! Even if it seems pointless, keep chugging along and some good things will happen!",
+        "score": 1,
+        "created_utc": 1745435892
+      }
+    ],
+    "num_comments_cleaned": 2,
+    "comments_removed": 1,
+    "removed": true,
+    "remove_reasons": [
+      "too_short"
+    ],
+    "text_length": 18
+  }
+]

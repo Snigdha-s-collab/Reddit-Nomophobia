@@ -1,0 +1,90 @@
+======================================================================
+REDDIT DATA CLEANING REPORT
+======================================================================
+
+Date: 2026-06-15 10:16:03
+
+Subreddits cleaned: 4
+
+----------------------------------------------------------------------
+r/nosurf
+----------------------------------------------------------------------
+Total posts collected: 800
+Posts kept: 798 (99.8%)
+Posts removed: 2 (0.2%)
+
+Removal reasons:
+  - Deleted/removed: 0
+  - Bot posts: 0
+  - Too short: 2
+  - Non-English: 0
+
+Comments:
+  - Original: 2453
+  - Kept: 5663 (230.9%)
+  - Removed: 970
+
+----------------------------------------------------------------------
+r/digitalminimalism
+----------------------------------------------------------------------
+Total posts collected: 600
+Posts kept: 595 (99.2%)
+Posts removed: 5 (0.8%)
+
+Removal reasons:
+  - Deleted/removed: 0
+  - Bot posts: 2
+  - Too short: 3
+  - Non-English: 0
+
+Comments:
+  - Original: 6453
+  - Kept: 8651 (134.1%)
+  - Removed: 313
+
+----------------------------------------------------------------------
+r/dumbphones
+----------------------------------------------------------------------
+Total posts collected: 600
+Posts kept: 597 (99.5%)
+Posts removed: 3 (0.5%)
+
+Removal reasons:
+  - Deleted/removed: 0
+  - Bot posts: 0
+  - Too short: 3
+  - Non-English: 0
+
+Comments:
+  - Original: 3238
+  - Kept: 0 (0.0%)
+  - Removed: 0
+
+----------------------------------------------------------------------
+r/StopGaming
+----------------------------------------------------------------------
+Total posts collected: 400
+Posts kept: 394 (98.5%)
+Posts removed: 6 (1.5%)
+
+Removal reasons:
+  - Deleted/removed: 0
+  - Bot posts: 0
+  - Too short: 6
+  - Non-English: 0
+
+Comments:
+  - Original: 2802
+  - Kept: 3854 (137.5%)
+  - Removed: 133
+
+======================================================================
+OVERALL SUMMARY
+======================================================================
+Total posts collected: 2400
+Total posts kept: 2384 (99.3%)
+Total posts removed: 16
+Total comments kept: 18168
+Total comments removed: 1416
+
+======================================================================

@@ -1,0 +1,214 @@
+======================================================================
+TOPIC MODELING SUMMARY - NOMOPHOBIA RESEARCH
+======================================================================
+
+Generated: 2026-06-17 11:11:59
+
+Total texts analyzed: 24627
+Topics discovered: 14
+Min topic size: 50
+Target number of topics: 15
+
+======================================================================
+ALL TOPICS (Ordered by Size)
+======================================================================
+
+TOPIC 0
+Size: 6799 texts (27.6%)
+Keywords:
+  - gaming (0.0394)
+  - addiction (0.0161)
+  - video games (0.0124)
+  - dopamine (0.0102)
+  - to play (0.0099)
+  - addicted (0.0090)
+  - relationship (0.0083)
+  - played (0.0072)
+  - to quit (0.0072)
+  - control (0.0070)
+
+TOPIC 1
+Size: 2669 texts (10.8%)
+Keywords:
+  - my phone (0.0282)
+  - smartphone (0.0212)
+  - android (0.0181)
+  - dumbphone (0.0177)
+  - dumb phone (0.0173)
+  - flip phone (0.0172)
+  - nokia (0.0140)
+  - whatsapp (0.0132)
+  - maps (0.0130)
+  - device (0.0120)
+
+TOPIC 2
+Size: 2029 texts (8.2%)
+Keywords:
+  - instagram (0.0394)
+  - tiktok (0.0273)
+  - facebook (0.0233)
+  - delete (0.0202)
+  - account (0.0186)
+  - subs (0.0181)
+  - shorts (0.0156)
+  - feed (0.0148)
+  - fb (0.0114)
+  - on social (0.0113)
+
+TOPIC 3
+Size: 718 texts (2.9%)
+Keywords:
+  - parents (0.0340)
+  - kid (0.0338)
+  - technology (0.0295)
+  - children (0.0262)
+  - child (0.0223)
+  - parent (0.0180)
+  - teens (0.0152)
+  - screens (0.0133)
+  - mom (0.0124)
+  - generation (0.0119)
+
+TOPIC 4
+Size: 527 texts (2.1%)
+Keywords:
+  - kindle (0.0474)
+  - self help (0.0356)
+  - fiction (0.0303)
+  - library (0.0224)
+  - pages (0.0205)
+  - reader (0.0193)
+  - apply (0.0181)
+  - of books (0.0168)
+  - chapter (0.0150)
+  - author (0.0142)
+
+TOPIC 5
+Size: 345 texts (1.4%)
+Keywords:
+  - listen (0.0758)
+  - spotify (0.0681)
+  - listen to (0.0654)
+  - listening to (0.0445)
+  - songs (0.0424)
+  - to music (0.0422)
+  - podcasts (0.0407)
+  - streaming (0.0362)
+  - cd (0.0347)
+  - to listen (0.0328)
+
+TOPIC 6
+Size: 241 texts (1.0%)
+Keywords:
+  - generated (0.0572)
+  - ai to (0.0494)
+  - write (0.0386)
+  - written (0.0381)
+  - of ai (0.0372)
+  - an ai (0.0367)
+  - by ai (0.0315)
+  - to write (0.0281)
+  - chatgpt (0.0261)
+  - using ai (0.0258)
+
+TOPIC 7
+Size: 240 texts (1.0%)
+Keywords:
+  - sleep (0.1512)
+  - alarm (0.1038)
+  - bed (0.0800)
+  - clock (0.0678)
+  - alarm clock (0.0565)
+  - waking (0.0435)
+  - to bed (0.0429)
+  - up at (0.0410)
+  - waking up (0.0402)
+  - to sleep (0.0349)
+
+TOPIC 8
+Size: 157 texts (0.6%)
+Keywords:
+  - meet (0.0494)
+  - club (0.0333)
+  - group (0.0318)
+  - to meet (0.0295)
+  - hang (0.0274)
+  - hang out (0.0262)
+  - to friends (0.0262)
+  - socializing (0.0208)
+  - class (0.0206)
+  - events (0.0197)
+
+TOPIC 9
+Size: 145 texts (0.6%)
+Keywords:
+  - scrolling (0.1573)
+  - doom (0.0778)
+  - doomscrolling (0.0755)
+  - doom scrolling (0.0630)
+  - scroll (0.0611)
+  - smoking (0.0373)
+  - mindless (0.0267)
+  - of scrolling (0.0219)
+  - doom scroll (0.0213)
+  - mindless scrolling (0.0208)
+
+TOPIC 10
+Size: 105 texts (0.4%)
+Keywords:
+  - chatgpt (0.3079)
+  - gpt (0.1664)
+  - chat gpt (0.1436)
+  - cat (0.0648)
+  - chatgpt to (0.0584)
+  - gpt to (0.0492)
+  - to write (0.0393)
+  - write (0.0333)
+  - using chatgpt (0.0322)
+  - act (0.0286)
+
+TOPIC 11
+Size: 67 texts (0.3%)
+Keywords:
+  - sugar (0.1390)
+  - weight (0.0762)
+  - diet (0.0637)
+  - blood (0.0539)
+  - got to (0.0501)
+  - fruit (0.0500)
+  - calories (0.0467)
+  - increasing (0.0464)
+  - my sister (0.0446)
+  - ice cream (0.0446)
+
+TOPIC 12
+Size: 55 texts (0.2%)
+Keywords:
+  - camera (0.4334)
+  - film (0.1806)
+  - cameras (0.1451)
+  - photos (0.0987)
+  - pictures (0.0661)
+  - bluetooth (0.0593)
+  - photo (0.0569)
+  - compact (0.0555)
+  - transfer (0.0482)
+  - series (0.0478)
+
+TOPIC 13
+Size: 51 texts (0.2%)
+Keywords:
+  - promotion (0.4631)
+  - visible (0.4239)
+  - of new (0.4220)
+  - remain (0.4102)
+  - no self (0.3577)
+  - breaking (0.2670)
+  - spam (0.2392)
+  - advertising (0.1660)
+  - result in (0.1318)
+  - posts in (0.1294)
+
+======================================================================
+END OF SUMMARY
+======================================================================

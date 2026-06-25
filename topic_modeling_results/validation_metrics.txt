@@ -1,0 +1,54 @@
+======================================================================
+TOPIC MODEL VALIDATION METRICS
+======================================================================
+
+1. OVERALL COHERENCE SCORE
+----------------------------------------------------------------------
+Coherence (c_v): 0.5129
+
+Interpretation:
+  ✅ EXCELLENT - Topics are highly coherent
+
+Note: Coherence scores typically range from 0.3 to 0.7
+Higher scores indicate more interpretable, meaningful topics.
+
+
+2. PER-TOPIC COHERENCE SCORES
+----------------------------------------------------------------------
+Topic_0: 0.4902
+Topic_1: 0.7581
+Topic_10: 0.3265
+Topic_11: 0.3931
+Topic_12: 0.4214
+Topic_13: 0.2136
+Topic_2: 0.6589
+Topic_3: 0.5951
+Topic_4: 0.2528
+Topic_5: 0.7917
+Topic_6: 0.4631
+Topic_7: 0.8374
+Topic_8: 0.4850
+Topic_9: 0.4930
+
+3. TOPIC DIVERSITY
+----------------------------------------------------------------------
+Diversity score: 0.9786
+Unique keywords: 137
+Total keywords: 140
+
+Interpretation:
+  ✅ EXCELLENT - Topics are very distinct
+
+Note: Higher diversity indicates topics are more distinct.
+Lower diversity may indicate overlapping themes.
+
+
+4. SUMMARY FOR RESEARCH PAPER
+----------------------------------------------------------------------
+To report in Methods/Results section:
+
+"Topic model quality was validated using coherence score (c_v = 0.513) indicating good topic interpretability. Topic diversity score (0.979) suggests topics are reasonably distinct from one another.
+
+======================================================================
+END OF VALIDATION REPORT
+======================================================================

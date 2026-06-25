@@ -1,0 +1,78 @@
+======================================================================
+RECOVERY SUBREDDITS - CLEANING REPORT
+======================================================================
+
+Date: 2026-06-15 13:34:41
+
+Nomophobia Relevance Enforcement: True
+Min Keyword Matches Required: 1
+
+Subreddits cleaned: 3
+
+----------------------------------------------------------------------
+r/productivity
+----------------------------------------------------------------------
+Total posts: 259
+Posts kept: 257 (99.2%)
+Posts removed: 2 (0.8%)
+
+Removal reasons:
+  - Not nomophobia-relevant: 0
+  - Deleted/removed: 0
+  - Bot posts: 2
+  - Too short: 0
+  - Non-English: 0
+
+Comments:
+  - Original: 2706
+  - Kept: 2303
+  - Removed: 119
+
+----------------------------------------------------------------------
+r/getdisciplined
+----------------------------------------------------------------------
+Total posts: 228
+Posts kept: 228 (100.0%)
+Posts removed: 0 (0.0%)
+
+Removal reasons:
+  - Not nomophobia-relevant: 0
+  - Deleted/removed: 0
+  - Bot posts: 0
+  - Too short: 0
+  - Non-English: 0
+
+Comments:
+  - Original: 3144
+  - Kept: 2102
+  - Removed: 69
+
+----------------------------------------------------------------------
+r/selfimprovement
+----------------------------------------------------------------------
+Total posts: 295
+Posts kept: 294 (99.7%)
+Posts removed: 1 (0.3%)
+
+Removal reasons:
+  - Not nomophobia-relevant: 0
+  - Deleted/removed: 0
+  - Bot posts: 1
+  - Too short: 0
+  - Non-English: 0
+
+Comments:
+  - Original: 5134
+  - Kept: 3830
+  - Removed: 110
+
+======================================================================
+OVERALL SUMMARY
+======================================================================
+Total posts collected: 782
+Total posts kept: 779 (99.6%)
+Total removed: 3
+  - Irrelevant: 0 (0.0%)
+Total comments kept: 8235
+
+======================================================================
