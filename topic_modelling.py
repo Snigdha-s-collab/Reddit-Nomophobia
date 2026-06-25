@@ -7,7 +7,7 @@ import json
 import os
 from bertopic import BERTopic
 from sentence_transformers import SentenceTransformer
-from sklearn.feature_extraction.text import CountVectorizer
+from sklearn.feature_extraction.text import CountVectorizer, ENGLISH_STOP_WORDS
 import pandas as pd
 import warnings
 warnings.filterwarnings('ignore')
@@ -27,23 +27,53 @@ CONFIG = {
         'cleaned_data/getdisciplined_cleaned.json',
         'cleaned_data/selfimprovement_cleaned.json'
     ],
-    
+
     # Output folder
     'output_folder': 'topic_modeling_results',
-    
+
     # Settings
-    'min_topic_size': 15,        # Minimum posts per topic
-    'nr_topics': 'auto',         # Auto-detect number of topics
-    'top_n_words': 10,           # Keywords per topic
-    'min_text_length': 50,       # Minimum characters
-    
-    # Stopwords
-    'custom_stopwords': [
-        'like', 'just', 'know', 'really', 'think', 'want',
-        'im', 'ive', 'dont', 'cant', 'would', 'also',
-        'make', 'get', 'go', 'need', 'use', 'feel', 'reddit'
-    ],
+    'min_topic_size': 15,
+    'nr_topics': 'auto',
+    'top_n_words': 10,
+    'min_text_length': 50
 }
+
+# ============================================================================
+# STOPWORDS
+# ============================================================================
+
+CUSTOM_STOPWORDS = {
+    "reddit","subreddit","post","posts","comment","comments",
+    "thread","threads","deleted","remove","removed","edit","edited",
+
+    "phone","phones","smartphone","smartphones",
+    "mobile","mobiles","device","devices",
+
+    "using","use","used",
+
+    "like","just","really","know","think","want",
+
+    "im","ive","id","ill","dont","cant","didnt",
+    "doesnt","isnt","wasnt",
+
+    "make","made","making",
+    "get","gets","getting","got",
+    "go","going",
+
+    "need","needs","needed",
+
+    "feel","felt",
+
+    "thing","things","people","person",
+    "someone","something",
+
+    "today","tomorrow","yesterday",
+    "yeah","ok","okay","yes",
+    "lol","haha"
+}
+
+STOPWORDS = list(ENGLISH_STOP_WORDS.union(CUSTOM_STOPWORDS))
+
 
 # ============================================================================
 # FUNCTIONS
@@ -108,35 +138,34 @@ def load_all_data():
     print(f"\n✅ Total texts: {len(all_texts)}")
     return all_texts, all_metadata
 
+
+
 def create_bertopic_model():
-    """Create BERTopic model"""
-    
     print("\n🤖 Creating BERTopic model...")
-    
-    # Sentence transformer
-    embedding_model = SentenceTransformer('all-MiniLM-L6-v2')
-    
-    # Vectorizer with stopwords
+
+    embedding_model = SentenceTransformer("all-MiniLM-L6-v2")
+
     vectorizer = CountVectorizer(
-        stop_words=CONFIG['custom_stopwords'],
-        min_df=3,
-        ngram_range=(1, 2)
+        stop_words=STOPWORDS,
+        ngram_range=(1,2),
+        min_df=5,
+        max_df=0.85
     )
-    
-    # BERTopic model
+
     model = BERTopic(
         embedding_model=embedding_model,
         vectorizer_model=vectorizer,
-        min_topic_size=CONFIG['min_topic_size'],
-        nr_topics=CONFIG['nr_topics'],
-        top_n_words=CONFIG['top_n_words'],
-        language='english',
+        min_topic_size=CONFIG["min_topic_size"],
+        nr_topics=CONFIG["nr_topics"],
+        top_n_words=CONFIG["top_n_words"],
+        language="english",
         calculate_probabilities=False,
         verbose=True
     )
-    
+
     print("✅ Model created")
     return model
+
 
 def run_topic_modeling(texts, metadata):
     """Run topic modeling"""
@@ -191,8 +220,8 @@ def save_results(model, topics, texts, metadata):
         
         keywords = model.get_topic(topic_id)
         
-        topics_dict[f'Topic_{topic_id}'] = {
-            'id': int(topic_id),
+        topics_dict[f'Topic_{topic_id + 1}'] = {
+            'id': int(topic_id + 1),
             'keywords': [word for word, _ in keywords],
             'scores': [float(score) for _, score in keywords],
             'size': int(topic_info[topic_info['Topic'] == topic_id]['Count'].values[0])
@@ -213,9 +242,9 @@ def save_results(model, topics, texts, metadata):
         # Get indices of this topic
         indices = [i for i, t in enumerate(topics) if t == topic_id][:5]
         
-        samples[f'Topic_{topic_id}'] = []
+        samples[f'Topic_{topic_id + 1}'] = []
         for idx in indices:
-            samples[f'Topic_{topic_id}'].append({
+            samples[f'Topic_{topic_id + 1}'].append({
                 'text': texts[idx][:200] + '...',
                 'subreddit': metadata[idx]['subreddit'],
                 'title': metadata[idx]['title'][:100]
@@ -231,7 +260,9 @@ def save_results(model, topics, texts, metadata):
     
     try:
         # Bar chart
-        fig = model.visualize_barchart(top_n_topics=12, height=600)
+        fig = model.visualize_barchart(
+             top_n_topics=len(topic_info[topic_info["Topic"] != -1]),
+             height=800)
         bar_path = os.path.join(CONFIG['output_folder'], 'topics_barchart.html')
         fig.write_html(bar_path)
         print(f"✅ Bar chart: {bar_path}")
@@ -251,51 +282,62 @@ def save_results(model, topics, texts, metadata):
 
 def create_summary(model, topics):
     """Create text summary"""
-    
+
     print("\n" + "="*70)
     print("TOPIC SUMMARY")
     print("="*70)
-    
-    topic_info = model.get_topic_info()
-    
-    print("\nTop 10 Topics:\n")
-    
-    for idx, row in topic_info.head(11).iterrows():
-        if row['Topic'] == -1:
-            continue
-        
-        topic_id = row['Topic']
-        count = row['Count']
-        
-        keywords = model.get_topic(topic_id)[:5]
-        keyword_str = ', '.join([w for w, _ in keywords])
-        
-        print(f"Topic {topic_id}: {keyword_str}")
-        print(f"  Size: {count} texts\n")
-    
-    # Save to file
-    summary_path = os.path.join(CONFIG['output_folder'], 'summary.txt')
-    with open(summary_path, 'w', encoding='utf-8') as f:
-        f.write("TOPIC MODELING SUMMARY\n")
-        f.write("="*70 + "\n\n")
-        f.write(f"Total texts analyzed: {len(topics)}\n")
-        f.write(f"Topics discovered: {len(set(topics)) - 1}\n\n")
-        
-        f.write("Top Topics:\n\n")
-        for idx, row in topic_info.head(21).iterrows():
-            if row['Topic'] == -1:
-                continue
-            
-            topic_id = row['Topic']
-            count = row['Count']
-            keywords = model.get_topic(topic_id)[:7]
-            keyword_str = ', '.join([w for w, _ in keywords])
-            
-            f.write(f"Topic {topic_id}: {keyword_str}\n")
-            f.write(f"  Size: {count}\n\n")
-    
-    print(f"✅ Summary saved: {summary_path}")
 
+    topic_info = model.get_topic_info()
+
+    print("\nTop Topics:\n")
+
+    # Remove outlier topic
+    valid_topics = topic_info[topic_info["Topic"] != -1].reset_index(drop=True)
+
+    for display_id, (_, row) in enumerate(valid_topics.iterrows(), start=1):
+
+        topic_id = row["Topic"]
+        count = row["Count"]
+
+        keywords = model.get_topic(topic_id)[:5]
+        keyword_str = ", ".join([w for w, _ in keywords])
+
+        print(f"Topic {display_id}: {keyword_str}")
+        print(f"  Size: {count} texts\n")
+
+    # ================= Save Summary ================= #
+
+    summary_path = os.path.join(CONFIG['output_folder'], 'summary.txt')
+
+    with open(summary_path, 'w', encoding='utf-8') as f:
+
+        f.write("="*70 + "\n")
+        f.write("TOPIC MODELING SUMMARY - NOMOPHOBIA RESEARCH\n")
+        f.write("="*70 + "\n\n")
+
+        f.write(f"Total texts analyzed: {len(topics)}\n")
+        f.write(f"Topics discovered: {len(valid_topics)}\n\n")
+
+        f.write("="*70 + "\n")
+        f.write("ALL TOPICS\n")
+        f.write("="*70 + "\n\n")
+
+        for display_id, (_, row) in enumerate(valid_topics.iterrows(), start=1):
+
+            topic_id = row["Topic"]
+            count = row["Count"]
+
+            keywords = model.get_topic(topic_id)[:10]
+
+            keyword_str = ", ".join([w for w, _ in keywords])
+
+            percentage = (count / len(topics)) * 100
+
+            f.write(f"TOPIC {display_id}\n")
+            f.write(f"Size: {count} texts ({percentage:.1f}%)\n")
+            f.write(f"Keywords: {keyword_str}\n\n")
+
+    print(f"✅ Summary saved: {summary_path}")
 # ============================================================================
 # MAIN
 # ============================================================================

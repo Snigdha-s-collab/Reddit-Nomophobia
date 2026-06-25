@@ -2,213 +2,298 @@
 TOPIC MODELING SUMMARY - NOMOPHOBIA RESEARCH
 ======================================================================
 
-Generated: 2026-06-17 11:11:59
-
 Total texts analyzed: 24627
-Topics discovered: 14
-Min topic size: 50
-Target number of topics: 15
+Topics discovered: 72
 
 ======================================================================
-ALL TOPICS (Ordered by Size)
+ALL TOPICS
 ======================================================================
-
-TOPIC 0
-Size: 6799 texts (27.6%)
-Keywords:
-  - gaming (0.0394)
-  - addiction (0.0161)
-  - video games (0.0124)
-  - dopamine (0.0102)
-  - to play (0.0099)
-  - addicted (0.0090)
-  - relationship (0.0083)
-  - played (0.0072)
-  - to quit (0.0072)
-  - control (0.0070)
 
 TOPIC 1
-Size: 2669 texts (10.8%)
-Keywords:
-  - my phone (0.0282)
-  - smartphone (0.0212)
-  - android (0.0181)
-  - dumbphone (0.0177)
-  - dumb phone (0.0173)
-  - flip phone (0.0172)
-  - nokia (0.0140)
-  - whatsapp (0.0132)
-  - maps (0.0130)
-  - device (0.0120)
+Size: 7960 texts (32.3%)
+Keywords: gaming, games, game, life, play, day, playing, addiction, work, quit
 
 TOPIC 2
-Size: 2029 texts (8.2%)
-Keywords:
-  - instagram (0.0394)
-  - tiktok (0.0273)
-  - facebook (0.0233)
-  - delete (0.0202)
-  - account (0.0186)
-  - subs (0.0181)
-  - shorts (0.0156)
-  - feed (0.0148)
-  - fb (0.0114)
-  - on social (0.0113)
+Size: 650 texts (2.6%)
+Keywords: books, reading, read, book, kindle, self help, fiction, podcasts, help, reader
 
 TOPIC 3
-Size: 718 texts (2.9%)
-Keywords:
-  - parents (0.0340)
-  - kid (0.0338)
-  - technology (0.0295)
-  - children (0.0262)
-  - child (0.0223)
-  - parent (0.0180)
-  - teens (0.0152)
-  - screens (0.0133)
-  - mom (0.0124)
-  - generation (0.0119)
+Size: 639 texts (2.6%)
+Keywords: gaming, son, relationship, games, doesn, wants, game, play, change, does
 
 TOPIC 4
-Size: 527 texts (2.1%)
-Keywords:
-  - kindle (0.0474)
-  - self help (0.0356)
-  - fiction (0.0303)
-  - library (0.0224)
-  - pages (0.0205)
-  - reader (0.0193)
-  - apply (0.0181)
-  - of books (0.0168)
-  - chapter (0.0150)
-  - author (0.0142)
+Size: 475 texts (1.9%)
+Keywords: kids, kid, parents, children, child, parent, teens, screens, mom, generation
 
 TOPIC 5
-Size: 345 texts (1.4%)
-Keywords:
-  - listen (0.0758)
-  - spotify (0.0681)
-  - listen to (0.0654)
-  - listening to (0.0445)
-  - songs (0.0424)
-  - to music (0.0422)
-  - podcasts (0.0407)
-  - streaming (0.0362)
-  - cd (0.0347)
-  - to listen (0.0328)
+Size: 354 texts (1.4%)
+Keywords: thank, thanks, sharing, thank sharing, glad, appreciate, great, luck, congrats, hope
 
 TOPIC 6
-Size: 241 texts (1.0%)
-Keywords:
-  - generated (0.0572)
-  - ai to (0.0494)
-  - write (0.0386)
-  - written (0.0381)
-  - of ai (0.0372)
-  - an ai (0.0367)
-  - by ai (0.0315)
-  - to write (0.0281)
-  - chatgpt (0.0261)
-  - using ai (0.0258)
+Size: 308 texts (1.3%)
+Keywords: youtube, shorts, videos, watch, history, video, content, homepage, recommendations, channels
 
 TOPIC 7
-Size: 240 texts (1.0%)
-Keywords:
-  - sleep (0.1512)
-  - alarm (0.1038)
-  - bed (0.0800)
-  - clock (0.0678)
-  - alarm clock (0.0565)
-  - waking (0.0435)
-  - to bed (0.0429)
-  - up at (0.0410)
-  - waking up (0.0402)
-  - to sleep (0.0349)
+Size: 235 texts (1.0%)
+Keywords: ai, generated, ai generated, written, write, human, writing, chatgpt, robot, actually
 
 TOPIC 8
-Size: 157 texts (0.6%)
-Keywords:
-  - meet (0.0494)
-  - club (0.0333)
-  - group (0.0318)
-  - to meet (0.0295)
-  - hang (0.0274)
-  - hang out (0.0262)
-  - to friends (0.0262)
-  - socializing (0.0208)
-  - class (0.0206)
-  - events (0.0197)
+Size: 204 texts (0.8%)
+Keywords: music, spotify, listen, songs, listening, mp3, streaming, cd, albums, player
 
 TOPIC 9
-Size: 145 texts (0.6%)
-Keywords:
-  - scrolling (0.1573)
-  - doom (0.0778)
-  - doomscrolling (0.0755)
-  - doom scrolling (0.0630)
-  - scroll (0.0611)
-  - smoking (0.0373)
-  - mindless (0.0267)
-  - of scrolling (0.0219)
-  - doom scroll (0.0213)
-  - mindless scrolling (0.0208)
+Size: 186 texts (0.8%)
+Keywords: tiktok, tik, tok, tik tok, instagram, delete, app, videos, don tiktok, deleting
 
 TOPIC 10
-Size: 105 texts (0.4%)
-Keywords:
-  - chatgpt (0.3079)
-  - gpt (0.1664)
-  - chat gpt (0.1436)
-  - cat (0.0648)
-  - chatgpt to (0.0584)
-  - gpt to (0.0492)
-  - to write (0.0393)
-  - write (0.0333)
-  - using chatgpt (0.0322)
-  - act (0.0286)
+Size: 166 texts (0.7%)
+Keywords: digital, minimalism, digital minimalism, minimalist, tech, book, technology, digital minimalist, read, tools
 
 TOPIC 11
-Size: 67 texts (0.3%)
-Keywords:
-  - sugar (0.1390)
-  - weight (0.0762)
-  - diet (0.0637)
-  - blood (0.0539)
-  - got to (0.0501)
-  - fruit (0.0500)
-  - calories (0.0467)
-  - increasing (0.0464)
-  - my sister (0.0446)
-  - ice cream (0.0446)
+Size: 161 texts (0.7%)
+Keywords: friends, meet, club, group, volunteer, hang, friend, social, local, friendship
 
 TOPIC 12
-Size: 55 texts (0.2%)
-Keywords:
-  - camera (0.4334)
-  - film (0.1806)
-  - cameras (0.1451)
-  - photos (0.0987)
-  - pictures (0.0661)
-  - bluetooth (0.0593)
-  - photo (0.0569)
-  - compact (0.0555)
-  - transfer (0.0482)
-  - series (0.0478)
+Size: 158 texts (0.6%)
+Keywords: grayscale, color, greyscale, filters, shortcut, black white, black, turn, accessibility, colour
 
 TOPIC 13
-Size: 51 texts (0.2%)
-Keywords:
-  - promotion (0.4631)
-  - visible (0.4239)
-  - of new (0.4220)
-  - remain (0.4102)
-  - no self (0.3577)
-  - breaking (0.2670)
-  - spam (0.2392)
-  - advertising (0.1660)
-  - result in (0.1318)
-  - posts in (0.1294)
+Size: 138 texts (0.6%)
+Keywords: gym, walking, weight, week, body, calories, reps, muscle, start, running
 
-======================================================================
-END OF SUMMARY
-======================================================================
+TOPIC 14
+Size: 114 texts (0.5%)
+Keywords: adhd, symptoms, diagnosed, ocd, autistic, meds, diagnosis, distracted, medication, focus
+
+TOPIC 15
+Size: 114 texts (0.5%)
+Keywords: chatgpt, gpt, chat gpt, chat, cat, ai, tool, write, act, learning
+
+TOPIC 16
+Size: 91 texts (0.4%)
+Keywords: makeup, hair, attractive, face, look, weight, confidence, wear, women, ugly
+
+TOPIC 17
+Size: 80 texts (0.3%)
+Keywords: relationship, sex, love, woman, believe, told, women, happen, partner, trust
+
+TOPIC 18
+Size: 77 texts (0.3%)
+Keywords: age, life, 26, wasted, years, 40, 20, childhood, old, 20s
+
+TOPIC 19
+Size: 69 texts (0.3%)
+Keywords: women, men, woman, gender, female, beta, male, authentic, fantasies, coping
+
+TOPIC 20
+Size: 67 texts (0.3%)
+Keywords: art, creative, drawing, crochet, painting, visual, puzzles, draw, thinker, puzzle
+
+TOPIC 21
+Size: 59 texts (0.2%)
+Keywords: alarm, clock, alarm clock, wake, sound, set, light, sleep, volume, bed
+
+TOPIC 22
+Size: 58 texts (0.2%)
+Keywords: rss, feed, feeds, click, subs, page, settings, subscribed, subreddits, private
+
+TOPIC 23
+Size: 55 texts (0.2%)
+Keywords: launcher, smile, app, widget, minimalist, lifetime, launchers, free, minimal, homescreen
+
+TOPIC 24
+Size: 55 texts (0.2%)
+Keywords: camera, film, cameras, photos, quality, digital camera, pictures, digital, bluetooth, compact
+
+TOPIC 25
+Size: 52 texts (0.2%)
+Keywords: sugar, eat, fruit, weight, diet, pounds, food, increasing, reps, eating
+
+TOPIC 26
+Size: 52 texts (0.2%)
+Keywords: promotion, visible, remain, breaking, community, spam, new, advertising, self, error
+
+TOPIC 27
+Size: 47 texts (0.2%)
+Keywords: en, la, par, se, em, die, um, para, kinder, solo
+
+TOPIC 28
+Size: 44 texts (0.2%)
+Keywords: detox, digital detox, digital, book, tech, lot, overload, crochet, interested, bought
+
+TOPIC 29
+Size: 44 texts (0.2%)
+Keywords: whatsapp, messages, groups, number, texting, check, dumbphone, group, important, chats
+
+TOPIC 30
+Size: 43 texts (0.2%)
+Keywords: discord, group, chats, group chats, server, friends, group chat, chat, japanese, community
+
+TOPIC 31
+Size: 43 texts (0.2%)
+Keywords: outside, walk, nature, cooking, hiking, weather, walking, city, walks, house
+
+TOPIC 32
+Size: 40 texts (0.2%)
+Keywords: notifications, turn notifications, turn, notification, apps, app, settings, mute, turned, email
+
+TOPIC 33
+Size: 39 texts (0.2%)
+Keywords: blood, meds, mushrooms, symptoms, condition, cognitive, diagnosed, doctor, depression, effects
+
+TOPIC 34
+Size: 38 texts (0.2%)
+Keywords: walking, staring, public, approve, street, checking, sitting, looking, carrying, rude
+
+TOPIC 35
+Size: 37 texts (0.2%)
+Keywords: shower, bed, showering, showers, cold, cold showers, hair, sleep, 20 minutes, usually
+
+TOPIC 36
+Size: 37 texts (0.2%)
+Keywords: carry, bag, camera, notebook, mp3, backpack, pocket, wallet, card, mp3 player
+
+TOPIC 37
+Size: 36 texts (0.1%)
+Keywords: thank, thanks, interesting, check, heard, amazing, sounds interesting, sounds, exactly, link
+
+TOPIC 38
+Size: 35 texts (0.1%)
+Keywords: news, reading news, read news, reading, events, local, read, world, international, trump
+
+TOPIC 39
+Size: 35 texts (0.1%)
+Keywords: tv, movie, watching, unhealthy, watch, screentime, hours, movies, binge, watching movie
+
+TOPIC 40
+Size: 34 texts (0.1%)
+Keywords: reels, instagram, instagram reels, app, gay, page, suggested, block, ig, insta
+
+TOPIC 41
+Size: 33 texts (0.1%)
+Keywords: love, self, don love, love love, love don, self worth, concept, hate, healthy, growth
+
+TOPIC 42
+Size: 32 texts (0.1%)
+Keywords: instagram, messages, app, feed, dms, messenger, app instagram, safari, app called, ig
+
+TOPIC 43
+Size: 30 texts (0.1%)
+Keywords: photos, screenshots, photo, pictures, 000, roll, folder, tabs, albums, delete
+
+TOPIC 44
+Size: 29 texts (0.1%)
+Keywords: ink, ipad, pencil, paper, apple, note, air, strain, note taking, tablet
+
+TOPIC 45
+Size: 29 texts (0.1%)
+Keywords: tv, live music, real time, live, stream, real, view, music, noise, started
+
+TOPIC 46
+Size: 27 texts (0.1%)
+Keywords: desk, standing, setup, mouse, team, keyboard, computer, desktop, amazon, productivity
+
+TOPIC 47
+Size: 27 texts (0.1%)
+Keywords: humor, jokes, passive, joke, aggressive, funny, say, humour, mean, behavior
+
+TOPIC 48
+Size: 27 texts (0.1%)
+Keywords: voice, typing, speaking, plane, type, errors, flying, flight, feature, login
+
+TOPIC 49
+Size: 27 texts (0.1%)
+Keywords: nosurf, sub, echo, surfing, bad, echo chamber, chamber, motivate, non, negative
+
+TOPIC 50
+Size: 25 texts (0.1%)
+Keywords: caffeine, coffee, drinks, soda, drink, water, sugar, tea, cut, headache
+
+TOPIC 51
+Size: 25 texts (0.1%)
+Keywords: headphones, earbuds, noise, ears, ear, audio, surroundings, noise canceling, sound, hear
+
+TOPIC 52
+Size: 25 texts (0.1%)
+Keywords: tests, intelligence, test, higher, metric, anxiety depression, anxiety, odds, loss, measures
+
+TOPIC 53
+Size: 24 texts (0.1%)
+Keywords: famous, meant, community, goal, special, manifest, known, building, somebody, star
+
+TOPIC 54
+Size: 24 texts (0.1%)
+Keywords: bot, bots, good place, echo chamber, replied, chamber, echo, passing, ai, tell
+
+TOPIC 55
+Size: 24 texts (0.1%)
+Keywords: ad, advertising, ads, marketing, rules, sub, screenshots, swear, forum, ban
+
+TOPIC 56
+Size: 23 texts (0.1%)
+Keywords: em, ai, emojis, contains, emphasis, uploading, uses, humans, phrases, letters
+
+TOPIC 57
+Size: 23 texts (0.1%)
+Keywords: chrome, extension, browser, extensions, sites, scroll, stay focused, awesome, feedback, stay
+
+TOPIC 58
+Size: 23 texts (0.1%)
+Keywords: dm, nyc, hey, love, desperate, discuss, sent, interested, community, respond
+
+TOPIC 59
+Size: 22 texts (0.1%)
+Keywords: emails, inbox, email, unsubscribe, marketing, junk, zero, delete, spam, com
+
+TOPIC 60
+Size: 22 texts (0.1%)
+Keywords: linux, pc, transfer, old, windows, definitely try, install, case, laptop, 95
+
+TOPIC 61
+Size: 21 texts (0.1%)
+Keywords: anger, angry, mad, surroundings, pain, coping, adrenaline, wrong, checking, responding
+
+TOPIC 62
+Size: 21 texts (0.1%)
+Keywords: ticket, tickets, print, concert, code, customer service, customer, screenshot, screenshots, service
+
+TOPIC 63
+Size: 20 texts (0.1%)
+Keywords: treadmill, music, gym, workout, doing, sets, noise, running, listen music, working
+
+TOPIC 64
+Size: 19 texts (0.1%)
+Keywords: capitalism, west, capitalist, world, water, print, climate, history, millionaires, look ll
+
+TOPIC 65
+Size: 19 texts (0.1%)
+Keywords: birthday, birthdays, celebrate, parties, gift, surprise, messages, 22, older, cake
+
+TOPIC 66
+Size: 18 texts (0.1%)
+Keywords: pomodoro, blocks, breaks, technique, deadline, method, minute, work, timer, balance
+
+TOPIC 67
+Size: 17 texts (0.1%)
+Keywords: surfing, surf, mindlessly, lesson, sport, shitty, willpower, shows don, ago remember, question does
+
+TOPIC 68
+Size: 17 texts (0.1%)
+Keywords: hair, floor, organising, nail, privacy, important, cleaning, sharp, painting, measures
+
+TOPIC 69
+Size: 16 texts (0.1%)
+Keywords: accountability, group, members, goals, partner, buddy, guidelines, member, report, goal
+
+TOPIC 70
+Size: 16 texts (0.1%)
+Keywords: china, chinese, government, data, banned, india, american, propaganda, companies, collect
+
+TOPIC 71
+Size: 16 texts (0.1%)
+Keywords: mark, crime, green, led, meta, news, known, culture, allows, facebook
+
+TOPIC 72
+Size: 15 texts (0.1%)
+Keywords: hours, evenings, hours day, 11, afloat, day said, work, time depends, sure doesn, 12
+
